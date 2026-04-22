@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Crypto Wear</string>
+    <string name="loading">Loading...</string>
+    <string name="error_loading">Error loading data</string>
+    <string name="last_updated">Updated: %1$s</string>
+    <string name="btc">Bitcoin</string>
+    <string name="eth">Ethereum</string>
+    <string name="sol">Solana</string>
+    <string name="price_format">$%1$.2f</string>
+    <string name="change_format">%1$.2f%%</string>
+</resources>

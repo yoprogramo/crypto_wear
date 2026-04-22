@@ -1,0 +1,14 @@
+/home/espinosa/temp/gemma4/crypto_wear/app/src/main/java/com/example/cryptowear/data/CryptoPrice.kt
+/home/espinosa/temp/gemma4/crypto_wear/app/src/main/java/com/example/cryptowear/data/CryptoRepository.kt
+/home/espinosa/temp/gemma4/crypto_wear/app/src/main/java/com/example/cryptowear/CryptoWearApplication.kt
+/home/espinosa/temp/gemma4/crypto_wear/app/src/main/java/com/example/cryptowear/presentation/CryptoDetailScreen.kt
+/home/espinosa/temp/gemma4/crypto_wear/app/src/main/java/com/example/cryptowear/presentation/MainActivity.kt
+/home/espinosa/temp/gemma4/crypto_wear/app/src/main/java/com/example/cryptowear/presentation/theme/Theme.kt
+/home/espinosa/temp/gemma4/crypto_wear/app/src/main/java/com/example/cryptowear/presentation/theme/Color.kt
+/home/espinosa/temp/gemma4/crypto_wear/app/src/main/java/com/example/cryptowear/data/BinanceApiService.kt
+/home/espinosa/temp/gemma4/crypto_wear/app/src/main/java/com/example/cryptowear/data/CryptoPreferences.kt
+/home/espinosa/temp/gemma4/crypto_wear/app/src/main/java/com/example/cryptowear/presentation/CryptoListScreen.kt
+/home/espinosa/temp/gemma4/crypto_wear/app/src/main/java/com/example/cryptowear/data/RetrofitClient.kt
+/home/espinosa/temp/gemma4/crypto_wear/app/src/main/java/com/example/cryptowear/presentation/CryptoViewModel.kt
+/home/espinosa/temp/gemma4/crypto_wear/app/src/main/java/com/example/cryptowear/presentation/theme/Type.kt
+/home/espinosa/temp/gemma4/crypto_wear/app/src/main/java/com/example/cryptowear/worker/CryptoRefreshWorker.kt

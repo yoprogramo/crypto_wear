@@ -1,0 +1,14 @@
+R_DEF: Internal format may change without notice
+local
+drawable splash_icon
+mipmap ic_launcher
+string app_name
+string btc
+string change_format
+string error_loading
+string eth
+string last_updated
+string loading
+string price_format
+string sol
+style MainActivityTheme.Starting

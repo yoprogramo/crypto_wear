@@ -1,0 +1,769 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:2:1-40:12
+INJECTED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:2:1-40:12
+INJECTED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:2:1-40:12
+INJECTED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:2:1-40:12
+MERGED from [com.google.android.horologist:horologist-composables:0.5.22] /home/espinosa/.gradle/caches/transforms-3/bafe0f8612ed7d87ad6413094893e276/transformed/jetified-horologist-composables-0.5.22/AndroidManifest.xml:17:1-27:12
+MERGED from [com.google.android.gms:play-services-wearable:18.1.0] /home/espinosa/.gradle/caches/transforms-3/7582c3617bfced4386dda4e23c1a3fcc/transformed/jetified-play-services-wearable-18.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.android.horologist:horologist-compose-layout:0.5.22] /home/espinosa/.gradle/caches/transforms-3/4e7540903d55b0feb21042ef6d1343cd/transformed/jetified-horologist-compose-layout-0.5.22/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.wear.compose:compose-navigation:1.3.0] /home/espinosa/.gradle/caches/transforms-3/1a3018580ece5be52e0d3ce29889a803/transformed/jetified-compose-navigation-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.wear.compose:compose-material-core:1.3.0] /home/espinosa/.gradle/caches/transforms-3/4a1701b0151f05cf6779715fc7727db3/transformed/jetified-compose-material-core-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.wear.compose:compose-material:1.3.0] /home/espinosa/.gradle/caches/transforms-3/1efb52f644277acbf863583bee1e0383/transformed/jetified-compose-material-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.wear.compose:compose-foundation:1.3.0] /home/espinosa/.gradle/caches/transforms-3/c0452e5d17caa679207018805fee0a6d/transformed/jetified-compose-foundation-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-base:18.0.1] /home/espinosa/.gradle/caches/transforms-3/939d14d175b1645aa4ff726a272309aa/transformed/jetified-play-services-base-18.0.1/AndroidManifest.xml:16:1-24:12
+MERGED from [com.google.android.gms:play-services-tasks:18.0.1] /home/espinosa/.gradle/caches/transforms-3/6c0ec15d16689764210de04a301427ee/transformed/jetified-play-services-tasks-18.0.1/AndroidManifest.xml:2:1-6:12
+MERGED from [com.google.android.gms:play-services-basement:18.0.0] /home/espinosa/.gradle/caches/transforms-3/4e607593f2d17bdeb55a2d20b9197a46/transformed/jetified-play-services-basement-18.0.0/AndroidManifest.xml:16:1-26:12
+MERGED from [androidx.wear:wear:1.3.0] /home/espinosa/.gradle/caches/transforms-3/442771f64ef83dba88aefe15c6cad9e6/transformed/wear-1.3.0/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.work:work-runtime-ktx:2.9.0] /home/espinosa/.gradle/caches/transforms-3/6343e7bf98882828cb75316176637ac9/transformed/work-runtime-ktx-2.9.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:17:1-145:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.7] /home/espinosa/.gradle/caches/transforms-3/cf488de41d49764a1e3bf5667353f04b/transformed/navigation-common-ktx-2.7.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime:2.7.7] /home/espinosa/.gradle/caches/transforms-3/a4fad8fa6d1fd00bb59f0a145ec075bc/transformed/navigation-runtime-2.7.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common:2.7.7] /home/espinosa/.gradle/caches/transforms-3/4b4894dd3796137d2089155d2232f465/transformed/navigation-common-2.7.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.7] /home/espinosa/.gradle/caches/transforms-3/f5564c48cdcf11f4b3587c5636efd1bd/transformed/navigation-runtime-ktx-2.7.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.7.7] /home/espinosa/.gradle/caches/transforms-3/91293fbea60d75c59a52a9276ac33ee0/transformed/jetified-navigation-compose-2.7.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-ui-ktx:2.7.7] /home/espinosa/.gradle/caches/transforms-3/ee74f01d77802cb7a3d73112374c495b/transformed/navigation-ui-ktx-2.7.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-ui:2.7.7] /home/espinosa/.gradle/caches/transforms-3/bc263c5c0045f8555d67fd74c67e3e83/transformed/navigation-ui-2.7.7/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.material:material:1.4.0-beta01] /home/espinosa/.gradle/caches/transforms-3/7f59d8de5ceddf19e2e90400c40dd362/transformed/material-1.4.0-beta01/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /home/espinosa/.gradle/caches/transforms-3/b16c1511263438f0a7429a7e2930811a/transformed/jetified-viewpager2-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /home/espinosa/.gradle/caches/transforms-3/bfa5035b9a8c9af91b79dc213d548dfd/transformed/constraintlayout-2.0.1/AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat:1.2.0] /home/espinosa/.gradle/caches/transforms-3/198a277397ea3afd9a24b2d16bda8758/transformed/appcompat-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.2.4] /home/espinosa/.gradle/caches/transforms-3/8e5954aef1c91fa40976e998e64459cb/transformed/fragment-1.2.4/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.8.2] /home/espinosa/.gradle/caches/transforms-3/ab64c1a5d8c3af35b6f11f01d783b5fc/transformed/jetified-activity-1.8.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.8.2] /home/espinosa/.gradle/caches/transforms-3/cd79d1e1472600fe7df6900aee22af35/transformed/jetified-activity-ktx-1.8.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.paging:paging-compose:3.2.1] /home/espinosa/.gradle/caches/transforms-3/38e2585177c8f763bbd5cb3e3f7e9199/transformed/jetified-paging-compose-3.2.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/8d42c620046db31ac55e8b4f2840fc81/transformed/jetified-material-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/f9e2e4da68f091df8fbe267f98694092/transformed/jetified-material-icons-extended-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/dc84e85de6c7f70a3748b1f9aacdffa0/transformed/jetified-material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/d11a3ec8daf143cb865a22fbd5b75a39/transformed/jetified-material-ripple-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/3d5c43a1ff912ad6d77bc597422a6036/transformed/jetified-animation-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/9cd1c0e5e54ca6bfa1c3ead1735215cb/transformed/jetified-animation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/e7e4e55e7a25c451a1dd429e70da949c/transformed/jetified-foundation-layout-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/f1d98e6869150ae6ae8f404cc4994d4e/transformed/jetified-foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/e6064385900b016a49c991cd7608a3f4/transformed/jetified-ui-tooling-data-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/8a3a70ff8b5a45d68ce2af032d3576db/transformed/jetified-ui-unit-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/775233cd8c73e1be58e02624a2b20446/transformed/jetified-ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/8253da9d1cfed3282d8ea28bfa3a4d60/transformed/jetified-ui-geometry-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/0744923d976f609cad15d9b13ae8fa93/transformed/jetified-ui-util-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/2ac8c613e1b366fc07632366b20b2713/transformed/jetified-ui-text-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/3f57171ce395346f61a1d39c549008a8/transformed/jetified-ui-tooling-preview-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/074c5caa7b58670b32a744a439ae8d33/transformed/jetified-ui-tooling-release/AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.activity:activity-compose:1.8.2] /home/espinosa/.gradle/caches/transforms-3/fd509ecf7f17418b72ba01be134290f7/transformed/jetified-activity-compose-1.8.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/espinosa/.gradle/caches/transforms-3/bb44ff74ebc6a42769673e314b7530fb/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/espinosa/.gradle/caches/transforms-3/c532a5dda32a7d019e6b9a18d033a362/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /home/espinosa/.gradle/caches/transforms-3/0f04feaf2f306f81884090b06121cb78/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-service:2.7.0] /home/espinosa/.gradle/caches/transforms-3/bdaf7192946460c976f8bbc4fbb708e8/transformed/jetified-lifecycle-service-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /home/espinosa/.gradle/caches/transforms-3/1fe61cfe41f620f7875afd15f2dd5c72/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /home/espinosa/.gradle/caches/transforms-3/b073797a40ec3f75926c7b56e89fb260/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /home/espinosa/.gradle/caches/transforms-3/f465ee3a29489f9888dda422a12ba67c/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /home/espinosa/.gradle/caches/transforms-3/ff7377d0bf2a1098174b3cc51ee9a99e/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /home/espinosa/.gradle/caches/transforms-3/0bef000125ade997fa0ff5373ed896a1/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose:2.7.0] /home/espinosa/.gradle/caches/transforms-3/acd49bd7d04e3766b72f2fc7118b5789/transformed/jetified-lifecycle-runtime-compose-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /home/espinosa/.gradle/caches/transforms-3/7114e3cb6d670990eb3123905994ed01/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /home/espinosa/.gradle/caches/transforms-3/f4bc543dff47ba92dca67478414f5983/transformed/jetified-lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.transition:transition:1.3.0] /home/espinosa/.gradle/caches/transforms-3/4c55fc2822b58b63296caca7e648d435/transformed/transition-1.3.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /home/espinosa/.gradle/caches/transforms-3/af18baa92d72cc0049e3554f4685b2b2/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /home/espinosa/.gradle/caches/transforms-3/1cd7c1dd29b512ea96208aa933a82df6/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/espinosa/.gradle/caches/transforms-3/d77b5ceab07aab59c1a47e6de8b5d233/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/espinosa/.gradle/caches/transforms-3/21f5e046eca8ddab1495fbc1aa706d21/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /home/espinosa/.gradle/caches/transforms-3/1a798903ee7791a76e6493ee62204cef/transformed/jetified-lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] /home/espinosa/.gradle/caches/transforms-3/2c06f095295cd6a0d66a1e594d9e4b9c/transformed/jetified-lifecycle-viewmodel-compose-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/15435727cf78c8ff2a9351a342b25450/transformed/jetified-ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /home/espinosa/.gradle/caches/transforms-3/6fb96ae2d1c545cef857d434932ac56e/transformed/recyclerview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] /home/espinosa/.gradle/caches/transforms-3/20e563a4c79e07f7c88cdea5481da1f1/transformed/swiperefreshlayout-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.autofill:autofill:1.0.0] /home/espinosa/.gradle/caches/transforms-3/25db2767a80a127c28d63ab8586f135e/transformed/jetified-autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/espinosa/.gradle/caches/transforms-3/4761d9f7da669dd1c2b7340446fe7640/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /home/espinosa/.gradle/caches/transforms-3/a2bc69ad6858ae27e89c09892fadacdf/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /home/espinosa/.gradle/caches/transforms-3/8a870387efbe4701402e81f01ba9bbb7/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] /home/espinosa/.gradle/caches/transforms-3/7ca61618c2ea62b5727ed5b5d319c252/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.appcompat:appcompat-resources:1.2.0] /home/espinosa/.gradle/caches/transforms-3/84f9da672276e715676d640e0d578a18/transformed/jetified-appcompat-resources-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/espinosa/.gradle/caches/transforms-3/b37df47d41c950015068f558bdf64aef/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/espinosa/.gradle/caches/transforms-3/3bec44bee6b060c63739729ccf1ba6c6/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.12.0] /home/espinosa/.gradle/caches/transforms-3/5044b8b0db70f2b347810098fd890afd/transformed/core-1.12.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/espinosa/.gradle/caches/transforms-3/d3cd19293bb0bc2284604f3fea1833d5/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.12.0] /home/espinosa/.gradle/caches/transforms-3/29446669627c8cf6ac5a051815b056f1/transformed/jetified-core-ktx-1.12.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-splashscreen:1.0.1] /home/espinosa/.gradle/caches/transforms-3/904f907e0e48f0c14ba103126d7337dc/transformed/jetified-core-splashscreen-1.0.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.wear:wear-tooling-preview:1.0.0] /home/espinosa/.gradle/caches/transforms-3/8fc721865be788e7cee738256d71b0fd/transformed/jetified-wear-tooling-preview-1.0.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.room:room-ktx:2.5.0] /home/espinosa/.gradle/caches/transforms-3/c93ea18558029fa321bcc9d089cc7524/transformed/jetified-room-ktx-2.5.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.room:room-runtime:2.5.0] /home/espinosa/.gradle/caches/transforms-3/0a09ce7b4796d56b703b8d4d8658078d/transformed/room-runtime-2.5.0/AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /home/espinosa/.gradle/caches/transforms-3/a2f33916eac7e9e1248db58a63f69274/transformed/jetified-annotation-experimental-1.3.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/711911962a97c721684f4d835e6c84fa/transformed/jetified-runtime-saveable-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/23d2a6c5d60b5918265be3f81cbb75ca/transformed/jetified-runtime-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.sqlite:sqlite-framework:2.3.0] /home/espinosa/.gradle/caches/transforms-3/c0873ed3b75ffa78cbb61bb19a3a496e/transformed/sqlite-framework-2.3.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite:2.3.0] /home/espinosa/.gradle/caches/transforms-3/daf855a3b943c7c1a179b94007a7270b/transformed/sqlite-2.3.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/espinosa/.gradle/caches/transforms-3/5db727935f609029eb74ebaa266b9fca/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/espinosa/.gradle/caches/transforms-3/5619ab9954e2a8a28dff304260956b37/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/espinosa/.gradle/caches/transforms-3/b7ab098ff7a27e0df00531b3d23d8470/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/espinosa/.gradle/caches/transforms-3/ff74bd1b74389a79df9d941b0dfff7ab/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/espinosa/.gradle/caches/transforms-3/5d8e2e41cd63d8e63a256e212894cf94/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.tracing:tracing:1.0.0] /home/espinosa/.gradle/caches/transforms-3/6d1453ae65cb86fffe5282e9894f9f20/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /home/espinosa/.gradle/caches/transforms-3/0206d49dacab52a263eb66ef74765482/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/espinosa/.gradle/caches/transforms-3/5228c09935d3ae379a0bb6fa3680cc96/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /home/espinosa/.gradle/caches/transforms-3/62716d1ee8b5b6644a2dcd2e609b8145/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] /home/espinosa/.gradle/caches/transforms-3/519623ce98b93c06704bd6bf5e75d33b/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/espinosa/.gradle/caches/transforms-3/9da0e14a971aa837611d860dfb6fbeda/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:2:11-69
+uses-feature#android.hardware.type.watch
+ADDED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:5:5-64
+MERGED from [com.google.android.horologist:horologist-composables:0.5.22] /home/espinosa/.gradle/caches/transforms-3/bafe0f8612ed7d87ad6413094893e276/transformed/jetified-horologist-composables-0.5.22/AndroidManifest.xml:25:5-64
+MERGED from [com.google.android.horologist:horologist-composables:0.5.22] /home/espinosa/.gradle/caches/transforms-3/bafe0f8612ed7d87ad6413094893e276/transformed/jetified-horologist-composables-0.5.22/AndroidManifest.xml:25:5-64
+MERGED from [com.google.android.horologist:horologist-compose-layout:0.5.22] /home/espinosa/.gradle/caches/transforms-3/4e7540903d55b0feb21042ef6d1343cd/transformed/jetified-horologist-compose-layout-0.5.22/AndroidManifest.xml:25:5-64
+MERGED from [com.google.android.horologist:horologist-compose-layout:0.5.22] /home/espinosa/.gradle/caches/transforms-3/4e7540903d55b0feb21042ef6d1343cd/transformed/jetified-horologist-compose-layout-0.5.22/AndroidManifest.xml:25:5-64
+	android:name
+		ADDED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:5:19-61
+uses-permission#android.permission.INTERNET
+ADDED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:7:5-67
+	android:name
+		ADDED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:7:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:8:5-79
+MERGED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:24:5-79
+MERGED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:24:5-79
+	android:name
+		ADDED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:8:22-76
+uses-permission#android.permission.WAKE_LOCK
+ADDED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:9:5-68
+MERGED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:23:5-68
+MERGED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:23:5-68
+	android:name
+		ADDED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:9:22-65
+application
+ADDED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:11:5-38:19
+INJECTED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:11:5-38:19
+MERGED from [com.google.android.gms:play-services-wearable:18.1.0] /home/espinosa/.gradle/caches/transforms-3/7582c3617bfced4386dda4e23c1a3fcc/transformed/jetified-play-services-wearable-18.1.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-wearable:18.1.0] /home/espinosa/.gradle/caches/transforms-3/7582c3617bfced4386dda4e23c1a3fcc/transformed/jetified-play-services-wearable-18.1.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.gms:play-services-base:18.0.1] /home/espinosa/.gradle/caches/transforms-3/939d14d175b1645aa4ff726a272309aa/transformed/jetified-play-services-base-18.0.1/AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-base:18.0.1] /home/espinosa/.gradle/caches/transforms-3/939d14d175b1645aa4ff726a272309aa/transformed/jetified-play-services-base-18.0.1/AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-tasks:18.0.1] /home/espinosa/.gradle/caches/transforms-3/6c0ec15d16689764210de04a301427ee/transformed/jetified-play-services-tasks-18.0.1/AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.0.1] /home/espinosa/.gradle/caches/transforms-3/6c0ec15d16689764210de04a301427ee/transformed/jetified-play-services-tasks-18.0.1/AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.0.0] /home/espinosa/.gradle/caches/transforms-3/4e607593f2d17bdeb55a2d20b9197a46/transformed/jetified-play-services-basement-18.0.0/AndroidManifest.xml:20:5-24:19
+MERGED from [com.google.android.gms:play-services-basement:18.0.0] /home/espinosa/.gradle/caches/transforms-3/4e607593f2d17bdeb55a2d20b9197a46/transformed/jetified-play-services-basement-18.0.0/AndroidManifest.xml:20:5-24:19
+MERGED from [androidx.wear:wear:1.3.0] /home/espinosa/.gradle/caches/transforms-3/442771f64ef83dba88aefe15c6cad9e6/transformed/wear-1.3.0/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.wear:wear:1.3.0] /home/espinosa/.gradle/caches/transforms-3/442771f64ef83dba88aefe15c6cad9e6/transformed/wear-1.3.0/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:28:5-143:19
+MERGED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:28:5-143:19
+MERGED from [com.google.android.material:material:1.4.0-beta01] /home/espinosa/.gradle/caches/transforms-3/7f59d8de5ceddf19e2e90400c40dd362/transformed/material-1.4.0-beta01/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.4.0-beta01] /home/espinosa/.gradle/caches/transforms-3/7f59d8de5ceddf19e2e90400c40dd362/transformed/material-1.4.0-beta01/AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /home/espinosa/.gradle/caches/transforms-3/bfa5035b9a8c9af91b79dc213d548dfd/transformed/constraintlayout-2.0.1/AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /home/espinosa/.gradle/caches/transforms-3/bfa5035b9a8c9af91b79dc213d548dfd/transformed/constraintlayout-2.0.1/AndroidManifest.xml:9:5-20
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/074c5caa7b58670b32a744a439ae8d33/transformed/jetified-ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/074c5caa7b58670b32a744a439ae8d33/transformed/jetified-ui-tooling-release/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/espinosa/.gradle/caches/transforms-3/bb44ff74ebc6a42769673e314b7530fb/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/espinosa/.gradle/caches/transforms-3/bb44ff74ebc6a42769673e314b7530fb/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/espinosa/.gradle/caches/transforms-3/c532a5dda32a7d019e6b9a18d033a362/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/espinosa/.gradle/caches/transforms-3/c532a5dda32a7d019e6b9a18d033a362/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.12.0] /home/espinosa/.gradle/caches/transforms-3/5044b8b0db70f2b347810098fd890afd/transformed/core-1.12.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.12.0] /home/espinosa/.gradle/caches/transforms-3/5044b8b0db70f2b347810098fd890afd/transformed/core-1.12.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.room:room-runtime:2.5.0] /home/espinosa/.gradle/caches/transforms-3/0a09ce7b4796d56b703b8d4d8658078d/transformed/room-runtime-2.5.0/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime:2.5.0] /home/espinosa/.gradle/caches/transforms-3/0a09ce7b4796d56b703b8d4d8658078d/transformed/room-runtime-2.5.0/AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/espinosa/.gradle/caches/transforms-3/5db727935f609029eb74ebaa266b9fca/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/espinosa/.gradle/caches/transforms-3/5db727935f609029eb74ebaa266b9fca/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/espinosa/.gradle/caches/transforms-3/5619ab9954e2a8a28dff304260956b37/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/espinosa/.gradle/caches/transforms-3/5619ab9954e2a8a28dff304260956b37/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/espinosa/.gradle/caches/transforms-3/ff74bd1b74389a79df9d941b0dfff7ab/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/espinosa/.gradle/caches/transforms-3/ff74bd1b74389a79df9d941b0dfff7ab/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.12.0] /home/espinosa/.gradle/caches/transforms-3/5044b8b0db70f2b347810098fd890afd/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:16:9-35
+	android:label
+		ADDED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:15:9-41
+	tools:ignore
+		ADDED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:18:9-46
+	android:icon
+		ADDED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:14:9-43
+	android:allowBackup
+		ADDED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:13:9-35
+	android:theme
+		ADDED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:17:9-59
+	android:name
+		ADDED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:12:9-46
+uses-library#com.google.android.wearable
+ADDED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:20:9-22:39
+MERGED from [androidx.wear:wear:1.3.0] /home/espinosa/.gradle/caches/transforms-3/442771f64ef83dba88aefe15c6cad9e6/transformed/wear-1.3.0/AndroidManifest.xml:23:9-25:40
+MERGED from [androidx.wear:wear:1.3.0] /home/espinosa/.gradle/caches/transforms-3/442771f64ef83dba88aefe15c6cad9e6/transformed/wear-1.3.0/AndroidManifest.xml:23:9-25:40
+	android:required
+		ADDED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:22:13-36
+	android:name
+		ADDED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:21:13-55
+meta-data#com.google.android.wearable.standalone
+ADDED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:24:9-26:36
+	android:value
+		ADDED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:26:13-33
+	android:name
+		ADDED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:25:13-66
+activity#com.example.cryptowear.presentation.MainActivity
+ADDED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:28:9-37:20
+	android:exported
+		ADDED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:30:13-36
+	android:theme
+		ADDED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:32:13-62
+	android:taskAffinity
+		ADDED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:31:13-36
+	android:name
+		ADDED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:29:13-54
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:33:13-36:29
+action#android.intent.action.MAIN
+ADDED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:34:17-69
+	android:name
+		ADDED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:34:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:35:17-77
+	android:name
+		ADDED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml:35:27-74
+uses-sdk
+INJECTED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml
+INJECTED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml
+MERGED from [com.google.android.horologist:horologist-composables:0.5.22] /home/espinosa/.gradle/caches/transforms-3/bafe0f8612ed7d87ad6413094893e276/transformed/jetified-horologist-composables-0.5.22/AndroidManifest.xml:21:5-23:42
+MERGED from [com.google.android.horologist:horologist-composables:0.5.22] /home/espinosa/.gradle/caches/transforms-3/bafe0f8612ed7d87ad6413094893e276/transformed/jetified-horologist-composables-0.5.22/AndroidManifest.xml:21:5-23:42
+MERGED from [com.google.android.gms:play-services-wearable:18.1.0] /home/espinosa/.gradle/caches/transforms-3/7582c3617bfced4386dda4e23c1a3fcc/transformed/jetified-play-services-wearable-18.1.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-wearable:18.1.0] /home/espinosa/.gradle/caches/transforms-3/7582c3617bfced4386dda4e23c1a3fcc/transformed/jetified-play-services-wearable-18.1.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.horologist:horologist-compose-layout:0.5.22] /home/espinosa/.gradle/caches/transforms-3/4e7540903d55b0feb21042ef6d1343cd/transformed/jetified-horologist-compose-layout-0.5.22/AndroidManifest.xml:21:5-23:42
+MERGED from [com.google.android.horologist:horologist-compose-layout:0.5.22] /home/espinosa/.gradle/caches/transforms-3/4e7540903d55b0feb21042ef6d1343cd/transformed/jetified-horologist-compose-layout-0.5.22/AndroidManifest.xml:21:5-23:42
+MERGED from [androidx.wear.compose:compose-navigation:1.3.0] /home/espinosa/.gradle/caches/transforms-3/1a3018580ece5be52e0d3ce29889a803/transformed/jetified-compose-navigation-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.wear.compose:compose-navigation:1.3.0] /home/espinosa/.gradle/caches/transforms-3/1a3018580ece5be52e0d3ce29889a803/transformed/jetified-compose-navigation-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.wear.compose:compose-material-core:1.3.0] /home/espinosa/.gradle/caches/transforms-3/4a1701b0151f05cf6779715fc7727db3/transformed/jetified-compose-material-core-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.wear.compose:compose-material-core:1.3.0] /home/espinosa/.gradle/caches/transforms-3/4a1701b0151f05cf6779715fc7727db3/transformed/jetified-compose-material-core-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.wear.compose:compose-material:1.3.0] /home/espinosa/.gradle/caches/transforms-3/1efb52f644277acbf863583bee1e0383/transformed/jetified-compose-material-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.wear.compose:compose-material:1.3.0] /home/espinosa/.gradle/caches/transforms-3/1efb52f644277acbf863583bee1e0383/transformed/jetified-compose-material-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.wear.compose:compose-foundation:1.3.0] /home/espinosa/.gradle/caches/transforms-3/c0452e5d17caa679207018805fee0a6d/transformed/jetified-compose-foundation-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.wear.compose:compose-foundation:1.3.0] /home/espinosa/.gradle/caches/transforms-3/c0452e5d17caa679207018805fee0a6d/transformed/jetified-compose-foundation-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:18.0.1] /home/espinosa/.gradle/caches/transforms-3/939d14d175b1645aa4ff726a272309aa/transformed/jetified-play-services-base-18.0.1/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.0.1] /home/espinosa/.gradle/caches/transforms-3/939d14d175b1645aa4ff726a272309aa/transformed/jetified-play-services-base-18.0.1/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.0.1] /home/espinosa/.gradle/caches/transforms-3/6c0ec15d16689764210de04a301427ee/transformed/jetified-play-services-tasks-18.0.1/AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.0.1] /home/espinosa/.gradle/caches/transforms-3/6c0ec15d16689764210de04a301427ee/transformed/jetified-play-services-tasks-18.0.1/AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.0.0] /home/espinosa/.gradle/caches/transforms-3/4e607593f2d17bdeb55a2d20b9197a46/transformed/jetified-play-services-basement-18.0.0/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.0.0] /home/espinosa/.gradle/caches/transforms-3/4e607593f2d17bdeb55a2d20b9197a46/transformed/jetified-play-services-basement-18.0.0/AndroidManifest.xml:18:5-43
+MERGED from [androidx.wear:wear:1.3.0] /home/espinosa/.gradle/caches/transforms-3/442771f64ef83dba88aefe15c6cad9e6/transformed/wear-1.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.wear:wear:1.3.0] /home/espinosa/.gradle/caches/transforms-3/442771f64ef83dba88aefe15c6cad9e6/transformed/wear-1.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.work:work-runtime-ktx:2.9.0] /home/espinosa/.gradle/caches/transforms-3/6343e7bf98882828cb75316176637ac9/transformed/work-runtime-ktx-2.9.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.work:work-runtime-ktx:2.9.0] /home/espinosa/.gradle/caches/transforms-3/6343e7bf98882828cb75316176637ac9/transformed/work-runtime-ktx-2.9.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.7] /home/espinosa/.gradle/caches/transforms-3/cf488de41d49764a1e3bf5667353f04b/transformed/navigation-common-ktx-2.7.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.7] /home/espinosa/.gradle/caches/transforms-3/cf488de41d49764a1e3bf5667353f04b/transformed/navigation-common-ktx-2.7.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.7] /home/espinosa/.gradle/caches/transforms-3/a4fad8fa6d1fd00bb59f0a145ec075bc/transformed/navigation-runtime-2.7.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.7] /home/espinosa/.gradle/caches/transforms-3/a4fad8fa6d1fd00bb59f0a145ec075bc/transformed/navigation-runtime-2.7.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.7] /home/espinosa/.gradle/caches/transforms-3/4b4894dd3796137d2089155d2232f465/transformed/navigation-common-2.7.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.7] /home/espinosa/.gradle/caches/transforms-3/4b4894dd3796137d2089155d2232f465/transformed/navigation-common-2.7.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.7] /home/espinosa/.gradle/caches/transforms-3/f5564c48cdcf11f4b3587c5636efd1bd/transformed/navigation-runtime-ktx-2.7.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.7] /home/espinosa/.gradle/caches/transforms-3/f5564c48cdcf11f4b3587c5636efd1bd/transformed/navigation-runtime-ktx-2.7.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.7.7] /home/espinosa/.gradle/caches/transforms-3/91293fbea60d75c59a52a9276ac33ee0/transformed/jetified-navigation-compose-2.7.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.7.7] /home/espinosa/.gradle/caches/transforms-3/91293fbea60d75c59a52a9276ac33ee0/transformed/jetified-navigation-compose-2.7.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-ui-ktx:2.7.7] /home/espinosa/.gradle/caches/transforms-3/ee74f01d77802cb7a3d73112374c495b/transformed/navigation-ui-ktx-2.7.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-ui-ktx:2.7.7] /home/espinosa/.gradle/caches/transforms-3/ee74f01d77802cb7a3d73112374c495b/transformed/navigation-ui-ktx-2.7.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-ui:2.7.7] /home/espinosa/.gradle/caches/transforms-3/bc263c5c0045f8555d67fd74c67e3e83/transformed/navigation-ui-2.7.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-ui:2.7.7] /home/espinosa/.gradle/caches/transforms-3/bc263c5c0045f8555d67fd74c67e3e83/transformed/navigation-ui-2.7.7/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.4.0-beta01] /home/espinosa/.gradle/caches/transforms-3/7f59d8de5ceddf19e2e90400c40dd362/transformed/material-1.4.0-beta01/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.4.0-beta01] /home/espinosa/.gradle/caches/transforms-3/7f59d8de5ceddf19e2e90400c40dd362/transformed/material-1.4.0-beta01/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /home/espinosa/.gradle/caches/transforms-3/b16c1511263438f0a7429a7e2930811a/transformed/jetified-viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /home/espinosa/.gradle/caches/transforms-3/b16c1511263438f0a7429a7e2930811a/transformed/jetified-viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /home/espinosa/.gradle/caches/transforms-3/bfa5035b9a8c9af91b79dc213d548dfd/transformed/constraintlayout-2.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /home/espinosa/.gradle/caches/transforms-3/bfa5035b9a8c9af91b79dc213d548dfd/transformed/constraintlayout-2.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat:1.2.0] /home/espinosa/.gradle/caches/transforms-3/198a277397ea3afd9a24b2d16bda8758/transformed/appcompat-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat:1.2.0] /home/espinosa/.gradle/caches/transforms-3/198a277397ea3afd9a24b2d16bda8758/transformed/appcompat-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.2.4] /home/espinosa/.gradle/caches/transforms-3/8e5954aef1c91fa40976e998e64459cb/transformed/fragment-1.2.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.2.4] /home/espinosa/.gradle/caches/transforms-3/8e5954aef1c91fa40976e998e64459cb/transformed/fragment-1.2.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.8.2] /home/espinosa/.gradle/caches/transforms-3/ab64c1a5d8c3af35b6f11f01d783b5fc/transformed/jetified-activity-1.8.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.2] /home/espinosa/.gradle/caches/transforms-3/ab64c1a5d8c3af35b6f11f01d783b5fc/transformed/jetified-activity-1.8.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.2] /home/espinosa/.gradle/caches/transforms-3/cd79d1e1472600fe7df6900aee22af35/transformed/jetified-activity-ktx-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.8.2] /home/espinosa/.gradle/caches/transforms-3/cd79d1e1472600fe7df6900aee22af35/transformed/jetified-activity-ktx-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.paging:paging-compose:3.2.1] /home/espinosa/.gradle/caches/transforms-3/38e2585177c8f763bbd5cb3e3f7e9199/transformed/jetified-paging-compose-3.2.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.paging:paging-compose:3.2.1] /home/espinosa/.gradle/caches/transforms-3/38e2585177c8f763bbd5cb3e3f7e9199/transformed/jetified-paging-compose-3.2.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/8d42c620046db31ac55e8b4f2840fc81/transformed/jetified-material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/8d42c620046db31ac55e8b4f2840fc81/transformed/jetified-material-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/f9e2e4da68f091df8fbe267f98694092/transformed/jetified-material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/f9e2e4da68f091df8fbe267f98694092/transformed/jetified-material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/dc84e85de6c7f70a3748b1f9aacdffa0/transformed/jetified-material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/dc84e85de6c7f70a3748b1f9aacdffa0/transformed/jetified-material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/d11a3ec8daf143cb865a22fbd5b75a39/transformed/jetified-material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/d11a3ec8daf143cb865a22fbd5b75a39/transformed/jetified-material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/3d5c43a1ff912ad6d77bc597422a6036/transformed/jetified-animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/3d5c43a1ff912ad6d77bc597422a6036/transformed/jetified-animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/9cd1c0e5e54ca6bfa1c3ead1735215cb/transformed/jetified-animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/9cd1c0e5e54ca6bfa1c3ead1735215cb/transformed/jetified-animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/e7e4e55e7a25c451a1dd429e70da949c/transformed/jetified-foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/e7e4e55e7a25c451a1dd429e70da949c/transformed/jetified-foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/f1d98e6869150ae6ae8f404cc4994d4e/transformed/jetified-foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/f1d98e6869150ae6ae8f404cc4994d4e/transformed/jetified-foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/e6064385900b016a49c991cd7608a3f4/transformed/jetified-ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/e6064385900b016a49c991cd7608a3f4/transformed/jetified-ui-tooling-data-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/8a3a70ff8b5a45d68ce2af032d3576db/transformed/jetified-ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/8a3a70ff8b5a45d68ce2af032d3576db/transformed/jetified-ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/775233cd8c73e1be58e02624a2b20446/transformed/jetified-ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/775233cd8c73e1be58e02624a2b20446/transformed/jetified-ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/8253da9d1cfed3282d8ea28bfa3a4d60/transformed/jetified-ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/8253da9d1cfed3282d8ea28bfa3a4d60/transformed/jetified-ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/0744923d976f609cad15d9b13ae8fa93/transformed/jetified-ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/0744923d976f609cad15d9b13ae8fa93/transformed/jetified-ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/2ac8c613e1b366fc07632366b20b2713/transformed/jetified-ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/2ac8c613e1b366fc07632366b20b2713/transformed/jetified-ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/3f57171ce395346f61a1d39c549008a8/transformed/jetified-ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/3f57171ce395346f61a1d39c549008a8/transformed/jetified-ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/074c5caa7b58670b32a744a439ae8d33/transformed/jetified-ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/074c5caa7b58670b32a744a439ae8d33/transformed/jetified-ui-tooling-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.8.2] /home/espinosa/.gradle/caches/transforms-3/fd509ecf7f17418b72ba01be134290f7/transformed/jetified-activity-compose-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.8.2] /home/espinosa/.gradle/caches/transforms-3/fd509ecf7f17418b72ba01be134290f7/transformed/jetified-activity-compose-1.8.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/espinosa/.gradle/caches/transforms-3/bb44ff74ebc6a42769673e314b7530fb/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/espinosa/.gradle/caches/transforms-3/bb44ff74ebc6a42769673e314b7530fb/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/espinosa/.gradle/caches/transforms-3/c532a5dda32a7d019e6b9a18d033a362/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/espinosa/.gradle/caches/transforms-3/c532a5dda32a7d019e6b9a18d033a362/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /home/espinosa/.gradle/caches/transforms-3/0f04feaf2f306f81884090b06121cb78/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /home/espinosa/.gradle/caches/transforms-3/0f04feaf2f306f81884090b06121cb78/transformed/jetified-lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.7.0] /home/espinosa/.gradle/caches/transforms-3/bdaf7192946460c976f8bbc4fbb708e8/transformed/jetified-lifecycle-service-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-service:2.7.0] /home/espinosa/.gradle/caches/transforms-3/bdaf7192946460c976f8bbc4fbb708e8/transformed/jetified-lifecycle-service-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /home/espinosa/.gradle/caches/transforms-3/1fe61cfe41f620f7875afd15f2dd5c72/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /home/espinosa/.gradle/caches/transforms-3/1fe61cfe41f620f7875afd15f2dd5c72/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /home/espinosa/.gradle/caches/transforms-3/b073797a40ec3f75926c7b56e89fb260/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /home/espinosa/.gradle/caches/transforms-3/b073797a40ec3f75926c7b56e89fb260/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/espinosa/.gradle/caches/transforms-3/f465ee3a29489f9888dda422a12ba67c/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/espinosa/.gradle/caches/transforms-3/f465ee3a29489f9888dda422a12ba67c/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /home/espinosa/.gradle/caches/transforms-3/ff7377d0bf2a1098174b3cc51ee9a99e/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /home/espinosa/.gradle/caches/transforms-3/ff7377d0bf2a1098174b3cc51ee9a99e/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /home/espinosa/.gradle/caches/transforms-3/0bef000125ade997fa0ff5373ed896a1/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /home/espinosa/.gradle/caches/transforms-3/0bef000125ade997fa0ff5373ed896a1/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose:2.7.0] /home/espinosa/.gradle/caches/transforms-3/acd49bd7d04e3766b72f2fc7118b5789/transformed/jetified-lifecycle-runtime-compose-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose:2.7.0] /home/espinosa/.gradle/caches/transforms-3/acd49bd7d04e3766b72f2fc7118b5789/transformed/jetified-lifecycle-runtime-compose-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /home/espinosa/.gradle/caches/transforms-3/7114e3cb6d670990eb3123905994ed01/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /home/espinosa/.gradle/caches/transforms-3/7114e3cb6d670990eb3123905994ed01/transformed/jetified-lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /home/espinosa/.gradle/caches/transforms-3/f4bc543dff47ba92dca67478414f5983/transformed/jetified-lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /home/espinosa/.gradle/caches/transforms-3/f4bc543dff47ba92dca67478414f5983/transformed/jetified-lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.3.0] /home/espinosa/.gradle/caches/transforms-3/4c55fc2822b58b63296caca7e648d435/transformed/transition-1.3.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.3.0] /home/espinosa/.gradle/caches/transforms-3/4c55fc2822b58b63296caca7e648d435/transformed/transition-1.3.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /home/espinosa/.gradle/caches/transforms-3/af18baa92d72cc0049e3554f4685b2b2/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /home/espinosa/.gradle/caches/transforms-3/af18baa92d72cc0049e3554f4685b2b2/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /home/espinosa/.gradle/caches/transforms-3/1cd7c1dd29b512ea96208aa933a82df6/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /home/espinosa/.gradle/caches/transforms-3/1cd7c1dd29b512ea96208aa933a82df6/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/espinosa/.gradle/caches/transforms-3/d77b5ceab07aab59c1a47e6de8b5d233/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/espinosa/.gradle/caches/transforms-3/d77b5ceab07aab59c1a47e6de8b5d233/transformed/jetified-savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/espinosa/.gradle/caches/transforms-3/21f5e046eca8ddab1495fbc1aa706d21/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/espinosa/.gradle/caches/transforms-3/21f5e046eca8ddab1495fbc1aa706d21/transformed/jetified-savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /home/espinosa/.gradle/caches/transforms-3/1a798903ee7791a76e6493ee62204cef/transformed/jetified-lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /home/espinosa/.gradle/caches/transforms-3/1a798903ee7791a76e6493ee62204cef/transformed/jetified-lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] /home/espinosa/.gradle/caches/transforms-3/2c06f095295cd6a0d66a1e594d9e4b9c/transformed/jetified-lifecycle-viewmodel-compose-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] /home/espinosa/.gradle/caches/transforms-3/2c06f095295cd6a0d66a1e594d9e4b9c/transformed/jetified-lifecycle-viewmodel-compose-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/15435727cf78c8ff2a9351a342b25450/transformed/jetified-ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/15435727cf78c8ff2a9351a342b25450/transformed/jetified-ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /home/espinosa/.gradle/caches/transforms-3/6fb96ae2d1c545cef857d434932ac56e/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /home/espinosa/.gradle/caches/transforms-3/6fb96ae2d1c545cef857d434932ac56e/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] /home/espinosa/.gradle/caches/transforms-3/20e563a4c79e07f7c88cdea5481da1f1/transformed/swiperefreshlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] /home/espinosa/.gradle/caches/transforms-3/20e563a4c79e07f7c88cdea5481da1f1/transformed/swiperefreshlayout-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] /home/espinosa/.gradle/caches/transforms-3/25db2767a80a127c28d63ab8586f135e/transformed/jetified-autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /home/espinosa/.gradle/caches/transforms-3/25db2767a80a127c28d63ab8586f135e/transformed/jetified-autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/espinosa/.gradle/caches/transforms-3/4761d9f7da669dd1c2b7340446fe7640/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/espinosa/.gradle/caches/transforms-3/4761d9f7da669dd1c2b7340446fe7640/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /home/espinosa/.gradle/caches/transforms-3/a2bc69ad6858ae27e89c09892fadacdf/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /home/espinosa/.gradle/caches/transforms-3/a2bc69ad6858ae27e89c09892fadacdf/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /home/espinosa/.gradle/caches/transforms-3/8a870387efbe4701402e81f01ba9bbb7/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /home/espinosa/.gradle/caches/transforms-3/8a870387efbe4701402e81f01ba9bbb7/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /home/espinosa/.gradle/caches/transforms-3/7ca61618c2ea62b5727ed5b5d319c252/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /home/espinosa/.gradle/caches/transforms-3/7ca61618c2ea62b5727ed5b5d319c252/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.2.0] /home/espinosa/.gradle/caches/transforms-3/84f9da672276e715676d640e0d578a18/transformed/jetified-appcompat-resources-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.appcompat:appcompat-resources:1.2.0] /home/espinosa/.gradle/caches/transforms-3/84f9da672276e715676d640e0d578a18/transformed/jetified-appcompat-resources-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/espinosa/.gradle/caches/transforms-3/b37df47d41c950015068f558bdf64aef/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/espinosa/.gradle/caches/transforms-3/b37df47d41c950015068f558bdf64aef/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/espinosa/.gradle/caches/transforms-3/3bec44bee6b060c63739729ccf1ba6c6/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/espinosa/.gradle/caches/transforms-3/3bec44bee6b060c63739729ccf1ba6c6/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.12.0] /home/espinosa/.gradle/caches/transforms-3/5044b8b0db70f2b347810098fd890afd/transformed/core-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.12.0] /home/espinosa/.gradle/caches/transforms-3/5044b8b0db70f2b347810098fd890afd/transformed/core-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/espinosa/.gradle/caches/transforms-3/d3cd19293bb0bc2284604f3fea1833d5/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/espinosa/.gradle/caches/transforms-3/d3cd19293bb0bc2284604f3fea1833d5/transformed/jetified-customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.12.0] /home/espinosa/.gradle/caches/transforms-3/29446669627c8cf6ac5a051815b056f1/transformed/jetified-core-ktx-1.12.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.12.0] /home/espinosa/.gradle/caches/transforms-3/29446669627c8cf6ac5a051815b056f1/transformed/jetified-core-ktx-1.12.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-splashscreen:1.0.1] /home/espinosa/.gradle/caches/transforms-3/904f907e0e48f0c14ba103126d7337dc/transformed/jetified-core-splashscreen-1.0.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core-splashscreen:1.0.1] /home/espinosa/.gradle/caches/transforms-3/904f907e0e48f0c14ba103126d7337dc/transformed/jetified-core-splashscreen-1.0.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.wear:wear-tooling-preview:1.0.0] /home/espinosa/.gradle/caches/transforms-3/8fc721865be788e7cee738256d71b0fd/transformed/jetified-wear-tooling-preview-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.wear:wear-tooling-preview:1.0.0] /home/espinosa/.gradle/caches/transforms-3/8fc721865be788e7cee738256d71b0fd/transformed/jetified-wear-tooling-preview-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.room:room-ktx:2.5.0] /home/espinosa/.gradle/caches/transforms-3/c93ea18558029fa321bcc9d089cc7524/transformed/jetified-room-ktx-2.5.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-ktx:2.5.0] /home/espinosa/.gradle/caches/transforms-3/c93ea18558029fa321bcc9d089cc7524/transformed/jetified-room-ktx-2.5.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.room:room-runtime:2.5.0] /home/espinosa/.gradle/caches/transforms-3/0a09ce7b4796d56b703b8d4d8658078d/transformed/room-runtime-2.5.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime:2.5.0] /home/espinosa/.gradle/caches/transforms-3/0a09ce7b4796d56b703b8d4d8658078d/transformed/room-runtime-2.5.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /home/espinosa/.gradle/caches/transforms-3/a2f33916eac7e9e1248db58a63f69274/transformed/jetified-annotation-experimental-1.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /home/espinosa/.gradle/caches/transforms-3/a2f33916eac7e9e1248db58a63f69274/transformed/jetified-annotation-experimental-1.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/711911962a97c721684f4d835e6c84fa/transformed/jetified-runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/711911962a97c721684f4d835e6c84fa/transformed/jetified-runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/23d2a6c5d60b5918265be3f81cbb75ca/transformed/jetified-runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/23d2a6c5d60b5918265be3f81cbb75ca/transformed/jetified-runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.3.0] /home/espinosa/.gradle/caches/transforms-3/c0873ed3b75ffa78cbb61bb19a3a496e/transformed/sqlite-framework-2.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.3.0] /home/espinosa/.gradle/caches/transforms-3/c0873ed3b75ffa78cbb61bb19a3a496e/transformed/sqlite-framework-2.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.3.0] /home/espinosa/.gradle/caches/transforms-3/daf855a3b943c7c1a179b94007a7270b/transformed/sqlite-2.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.3.0] /home/espinosa/.gradle/caches/transforms-3/daf855a3b943c7c1a179b94007a7270b/transformed/sqlite-2.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/espinosa/.gradle/caches/transforms-3/5db727935f609029eb74ebaa266b9fca/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/espinosa/.gradle/caches/transforms-3/5db727935f609029eb74ebaa266b9fca/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/espinosa/.gradle/caches/transforms-3/5619ab9954e2a8a28dff304260956b37/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/espinosa/.gradle/caches/transforms-3/5619ab9954e2a8a28dff304260956b37/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/espinosa/.gradle/caches/transforms-3/b7ab098ff7a27e0df00531b3d23d8470/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/espinosa/.gradle/caches/transforms-3/b7ab098ff7a27e0df00531b3d23d8470/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/espinosa/.gradle/caches/transforms-3/ff74bd1b74389a79df9d941b0dfff7ab/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/espinosa/.gradle/caches/transforms-3/ff74bd1b74389a79df9d941b0dfff7ab/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/espinosa/.gradle/caches/transforms-3/5d8e2e41cd63d8e63a256e212894cf94/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/espinosa/.gradle/caches/transforms-3/5d8e2e41cd63d8e63a256e212894cf94/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.0.0] /home/espinosa/.gradle/caches/transforms-3/6d1453ae65cb86fffe5282e9894f9f20/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /home/espinosa/.gradle/caches/transforms-3/6d1453ae65cb86fffe5282e9894f9f20/transformed/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.documentfile:documentfile:1.0.0] /home/espinosa/.gradle/caches/transforms-3/0206d49dacab52a263eb66ef74765482/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /home/espinosa/.gradle/caches/transforms-3/0206d49dacab52a263eb66ef74765482/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/espinosa/.gradle/caches/transforms-3/5228c09935d3ae379a0bb6fa3680cc96/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/espinosa/.gradle/caches/transforms-3/5228c09935d3ae379a0bb6fa3680cc96/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /home/espinosa/.gradle/caches/transforms-3/62716d1ee8b5b6644a2dcd2e609b8145/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /home/espinosa/.gradle/caches/transforms-3/62716d1ee8b5b6644a2dcd2e609b8145/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /home/espinosa/.gradle/caches/transforms-3/519623ce98b93c06704bd6bf5e75d33b/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /home/espinosa/.gradle/caches/transforms-3/519623ce98b93c06704bd6bf5e75d33b/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/espinosa/.gradle/caches/transforms-3/9da0e14a971aa837611d860dfb6fbeda/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/espinosa/.gradle/caches/transforms-3/9da0e14a971aa837611d860dfb6fbeda/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml
+	tools:ignore
+		ADDED from [com.google.android.horologist:horologist-composables:0.5.22] /home/espinosa/.gradle/caches/transforms-3/bafe0f8612ed7d87ad6413094893e276/transformed/jetified-horologist-composables-0.5.22/AndroidManifest.xml:23:9-39
+	android:minSdkVersion
+		INJECTED from /home/espinosa/temp/gemma4/crypto_wear/app/src/main/AndroidManifest.xml
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.0.1] /home/espinosa/.gradle/caches/transforms-3/939d14d175b1645aa4ff726a272309aa/transformed/jetified-play-services-base-18.0.1/AndroidManifest.xml:20:9-22:45
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] /home/espinosa/.gradle/caches/transforms-3/939d14d175b1645aa4ff726a272309aa/transformed/jetified-play-services-base-18.0.1/AndroidManifest.xml:22:19-43
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] /home/espinosa/.gradle/caches/transforms-3/939d14d175b1645aa4ff726a272309aa/transformed/jetified-play-services-base-18.0.1/AndroidManifest.xml:21:19-78
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.0.1] /home/espinosa/.gradle/caches/transforms-3/939d14d175b1645aa4ff726a272309aa/transformed/jetified-play-services-base-18.0.1/AndroidManifest.xml:20:19-85
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.0.0] /home/espinosa/.gradle/caches/transforms-3/4e607593f2d17bdeb55a2d20b9197a46/transformed/jetified-play-services-basement-18.0.0/AndroidManifest.xml:21:9-23:69
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.0.0] /home/espinosa/.gradle/caches/transforms-3/4e607593f2d17bdeb55a2d20b9197a46/transformed/jetified-play-services-basement-18.0.0/AndroidManifest.xml:23:13-66
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.0.0] /home/espinosa/.gradle/caches/transforms-3/4e607593f2d17bdeb55a2d20b9197a46/transformed/jetified-play-services-basement-18.0.0/AndroidManifest.xml:22:13-58
+uses-permission#android.permission.RECEIVE_BOOT_COMPLETED
+ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:25:5-81
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:25:22-78
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:26:5-77
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:26:22-74
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:29:9-37:20
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/espinosa/.gradle/caches/transforms-3/bb44ff74ebc6a42769673e314b7530fb/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/espinosa/.gradle/caches/transforms-3/bb44ff74ebc6a42769673e314b7530fb/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/espinosa/.gradle/caches/transforms-3/c532a5dda32a7d019e6b9a18d033a362/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/espinosa/.gradle/caches/transforms-3/c532a5dda32a7d019e6b9a18d033a362/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/espinosa/.gradle/caches/transforms-3/5619ab9954e2a8a28dff304260956b37/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/espinosa/.gradle/caches/transforms-3/5619ab9954e2a8a28dff304260956b37/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/espinosa/.gradle/caches/transforms-3/ff74bd1b74389a79df9d941b0dfff7ab/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/espinosa/.gradle/caches/transforms-3/ff74bd1b74389a79df9d941b0dfff7ab/transformed/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:33:13-31
+	android:authorities
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:31:13-68
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:32:13-37
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:30:13-67
+meta-data#androidx.work.WorkManagerInitializer
+ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:34:13-36:52
+	android:value
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:36:17-49
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:35:17-68
+service#androidx.work.impl.background.systemalarm.SystemAlarmService
+ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:39:9-45:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:42:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:43:13-37
+	tools:ignore
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:44:13-60
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:45:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:41:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:40:13-88
+service#androidx.work.impl.background.systemjob.SystemJobService
+ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:46:9-52:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:49:13-70
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:50:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:51:13-69
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:52:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:48:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:47:13-84
+service#androidx.work.impl.foreground.SystemForegroundService
+ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:53:9-59:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:56:13-77
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:57:13-37
+	tools:ignore
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:58:13-60
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:59:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:55:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:54:13-81
+receiver#androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver
+ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:61:9-66:35
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:64:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:65:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:66:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:63:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:62:13-88
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy
+ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:67:9-77:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:70:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:71:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:72:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:69:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:68:13-106
+intent-filter#action:name:android.intent.action.ACTION_POWER_CONNECTED+action:name:android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:73:13-76:29
+action#android.intent.action.ACTION_POWER_CONNECTED
+ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:74:17-87
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:74:25-84
+action#android.intent.action.ACTION_POWER_DISCONNECTED
+ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:75:17-90
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:75:25-87
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy
+ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:78:9-88:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:81:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:82:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:83:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:80:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:79:13-104
+intent-filter#action:name:android.intent.action.BATTERY_LOW+action:name:android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:84:13-87:29
+action#android.intent.action.BATTERY_OKAY
+ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:85:17-77
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:85:25-74
+action#android.intent.action.BATTERY_LOW
+ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:86:17-76
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:86:25-73
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy
+ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:89:9-99:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:92:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:93:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:94:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:91:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:90:13-104
+intent-filter#action:name:android.intent.action.DEVICE_STORAGE_LOW+action:name:android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:95:13-98:29
+action#android.intent.action.DEVICE_STORAGE_LOW
+ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:96:17-83
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:96:25-80
+action#android.intent.action.DEVICE_STORAGE_OK
+ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:97:17-82
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:97:25-79
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy
+ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:100:9-109:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:103:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:104:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:105:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:102:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:101:13-103
+intent-filter#action:name:android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:106:13-108:29
+action#android.net.conn.CONNECTIVITY_CHANGE
+ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:107:17-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:107:25-76
+receiver#androidx.work.impl.background.systemalarm.RescheduleReceiver
+ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:110:9-121:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:113:13-36
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:114:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:115:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:112:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:111:13-88
+intent-filter#action:name:android.intent.action.BOOT_COMPLETED+action:name:android.intent.action.TIMEZONE_CHANGED+action:name:android.intent.action.TIME_SET
+ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:116:13-120:29
+action#android.intent.action.BOOT_COMPLETED
+ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:117:17-79
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:117:25-76
+action#android.intent.action.TIME_SET
+ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:118:17-73
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:118:25-70
+action#android.intent.action.TIMEZONE_CHANGED
+ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:119:17-81
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:119:25-78
+receiver#androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver
+ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:122:9-131:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:125:13-72
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:126:13-37
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:127:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:124:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:123:13-99
+intent-filter#action:name:androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:128:13-130:29
+action#androidx.work.impl.background.systemalarm.UpdateProxies
+ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:129:17-98
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:129:25-95
+receiver#androidx.work.impl.diagnostics.DiagnosticsReceiver
+ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:132:9-142:20
+	android:enabled
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:135:13-35
+	android:exported
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:136:13-36
+	android:permission
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:137:13-57
+	tools:targetApi
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:138:13-32
+	android:directBootAware
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:134:13-44
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:133:13-78
+intent-filter#action:name:androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:139:13-141:29
+action#androidx.work.diagnostics.REQUEST_DIAGNOSTICS
+ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:140:17-88
+	android:name
+		ADDED from [androidx.work:work-runtime:2.9.0] /home/espinosa/.gradle/caches/transforms-3/e70b87537b4ffa2c8b6c6e8fe2324d94/transformed/work-runtime-2.9.0/AndroidManifest.xml:140:25-85
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/074c5caa7b58670b32a744a439ae8d33/transformed/jetified-ui-tooling-release/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/074c5caa7b58670b32a744a439ae8d33/transformed/jetified-ui-tooling-release/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.6.1] /home/espinosa/.gradle/caches/transforms-3/074c5caa7b58670b32a744a439ae8d33/transformed/jetified-ui-tooling-release/AndroidManifest.xml:24:13-71
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /home/espinosa/.gradle/caches/transforms-3/bb44ff74ebc6a42769673e314b7530fb/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/espinosa/.gradle/caches/transforms-3/bb44ff74ebc6a42769673e314b7530fb/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/espinosa/.gradle/caches/transforms-3/bb44ff74ebc6a42769673e314b7530fb/transformed/jetified-emoji2-1.3.0/AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/espinosa/.gradle/caches/transforms-3/c532a5dda32a7d019e6b9a18d033a362/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/espinosa/.gradle/caches/transforms-3/c532a5dda32a7d019e6b9a18d033a362/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/espinosa/.gradle/caches/transforms-3/c532a5dda32a7d019e6b9a18d033a362/transformed/jetified-lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /home/espinosa/.gradle/caches/transforms-3/5044b8b0db70f2b347810098fd890afd/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] /home/espinosa/.gradle/caches/transforms-3/5044b8b0db70f2b347810098fd890afd/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /home/espinosa/.gradle/caches/transforms-3/5044b8b0db70f2b347810098fd890afd/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+permission#com.example.cryptowear.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /home/espinosa/.gradle/caches/transforms-3/5044b8b0db70f2b347810098fd890afd/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.12.0] /home/espinosa/.gradle/caches/transforms-3/5044b8b0db70f2b347810098fd890afd/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /home/espinosa/.gradle/caches/transforms-3/5044b8b0db70f2b347810098fd890afd/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /home/espinosa/.gradle/caches/transforms-3/5044b8b0db70f2b347810098fd890afd/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /home/espinosa/.gradle/caches/transforms-3/5044b8b0db70f2b347810098fd890afd/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+uses-permission#com.example.cryptowear.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.12.0] /home/espinosa/.gradle/caches/transforms-3/5044b8b0db70f2b347810098fd890afd/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.12.0] /home/espinosa/.gradle/caches/transforms-3/5044b8b0db70f2b347810098fd890afd/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.5.0] /home/espinosa/.gradle/caches/transforms-3/0a09ce7b4796d56b703b8d4d8658078d/transformed/room-runtime-2.5.0/AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime:2.5.0] /home/espinosa/.gradle/caches/transforms-3/0a09ce7b4796d56b703b8d4d8658078d/transformed/room-runtime-2.5.0/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime:2.5.0] /home/espinosa/.gradle/caches/transforms-3/0a09ce7b4796d56b703b8d4d8658078d/transformed/room-runtime-2.5.0/AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime:2.5.0] /home/espinosa/.gradle/caches/transforms-3/0a09ce7b4796d56b703b8d4d8658078d/transformed/room-runtime-2.5.0/AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime:2.5.0] /home/espinosa/.gradle/caches/transforms-3/0a09ce7b4796d56b703b8d4d8658078d/transformed/room-runtime-2.5.0/AndroidManifest.xml:25:13-74
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/espinosa/.gradle/caches/transforms-3/5619ab9954e2a8a28dff304260956b37/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/espinosa/.gradle/caches/transforms-3/5619ab9954e2a8a28dff304260956b37/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/espinosa/.gradle/caches/transforms-3/5619ab9954e2a8a28dff304260956b37/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/espinosa/.gradle/caches/transforms-3/5619ab9954e2a8a28dff304260956b37/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/espinosa/.gradle/caches/transforms-3/5619ab9954e2a8a28dff304260956b37/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/espinosa/.gradle/caches/transforms-3/5619ab9954e2a8a28dff304260956b37/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/espinosa/.gradle/caches/transforms-3/5619ab9954e2a8a28dff304260956b37/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/espinosa/.gradle/caches/transforms-3/5619ab9954e2a8a28dff304260956b37/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/espinosa/.gradle/caches/transforms-3/5619ab9954e2a8a28dff304260956b37/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/espinosa/.gradle/caches/transforms-3/5619ab9954e2a8a28dff304260956b37/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/espinosa/.gradle/caches/transforms-3/5619ab9954e2a8a28dff304260956b37/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/espinosa/.gradle/caches/transforms-3/5619ab9954e2a8a28dff304260956b37/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/espinosa/.gradle/caches/transforms-3/5619ab9954e2a8a28dff304260956b37/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/espinosa/.gradle/caches/transforms-3/5619ab9954e2a8a28dff304260956b37/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/espinosa/.gradle/caches/transforms-3/5619ab9954e2a8a28dff304260956b37/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/espinosa/.gradle/caches/transforms-3/5619ab9954e2a8a28dff304260956b37/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/espinosa/.gradle/caches/transforms-3/5619ab9954e2a8a28dff304260956b37/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/espinosa/.gradle/caches/transforms-3/5619ab9954e2a8a28dff304260956b37/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/espinosa/.gradle/caches/transforms-3/5619ab9954e2a8a28dff304260956b37/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/espinosa/.gradle/caches/transforms-3/5619ab9954e2a8a28dff304260956b37/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.0] /home/espinosa/.gradle/caches/transforms-3/5619ab9954e2a8a28dff304260956b37/transformed/jetified-profileinstaller-1.3.0/AndroidManifest.xml:50:25-92

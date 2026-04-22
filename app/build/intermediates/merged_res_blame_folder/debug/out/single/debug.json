@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.example.cryptowear.app-merged_res-83:/mipmap-xxxhdpi_ic_launcher.xml.flat",
+        "source": "com.example.cryptowear.app-main-85:/mipmap-xxxhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.cryptowear.app-merged_res-83:/mipmap-hdpi_ic_launcher.xml.flat",
+        "source": "com.example.cryptowear.app-main-85:/mipmap-hdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.cryptowear.app-merged_res-83:/mipmap-xxhdpi_ic_launcher.xml.flat",
+        "source": "com.example.cryptowear.app-main-85:/mipmap-xxhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.cryptowear.app-merged_res-83:/drawable_splash_icon.xml.flat",
+        "source": "com.example.cryptowear.app-main-85:/drawable/splash_icon.xml"
+    },
+    {
+        "merged": "com.example.cryptowear.app-merged_res-83:/mipmap-xhdpi_ic_launcher.xml.flat",
+        "source": "com.example.cryptowear.app-main-85:/mipmap-xhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.cryptowear.app-merged_res-83:/mipmap-mdpi_ic_launcher.xml.flat",
+        "source": "com.example.cryptowear.app-main-85:/mipmap-mdpi/ic_launcher.xml"
+    }
+]

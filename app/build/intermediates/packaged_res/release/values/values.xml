@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Crypto Wear</string>
+    <string name="btc">Bitcoin</string>
+    <string name="change_format">%1$.2f%%</string>
+    <string name="error_loading">Error loading data</string>
+    <string name="eth">Ethereum</string>
+    <string name="last_updated">Updated: %1$s</string>
+    <string name="loading">Loading...</string>
+    <string name="price_format">$%1$.2f</string>
+    <string name="sol">Solana</string>
+    <style name="MainActivityTheme.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@android:color/black</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/splash_icon</item>
+        <item name="postSplashScreenTheme">@android:style/Theme.DeviceDefault</item>
+    </style>
+</resources>
